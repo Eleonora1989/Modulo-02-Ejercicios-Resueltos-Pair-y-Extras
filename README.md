@@ -1,6 +1,6 @@
-# Repositorio de ejercicios realizados en clase por las profes de la promoción 63
+# Repositorio de ejercicios de los materiales
 
-En este repositorio las profesoras vamos a subir ejemplos y ejercicios realizados en clase para que podáis practicar.
+En este repositorio las profesoras vamos a subir las soluciones de los ejercicios de los materiales y del pair programming . 
 
 ## Cómo trabajar con este repo
 
@@ -10,17 +10,25 @@ En este repositorio las profesoras vamos a subir ejemplos y ejercicios realizado
 
 ## Entendiendo la estructura del repo
 
-```text
-/da-promo-63-ejercicios-en-clase
-  / modulo-1
-    ├ modulo-1-leccion-01-ejercicio-01-variables
-    ├ modulo-1-leccion-01-ejercicio-02-listas-y-tuplas
-    └ ejercicios-resueltos
+Los ejercicios están colocados por orden con la siguiente nomenclatura:
 
-  / modulo-2
-    ├ modulo-2-leccion-01-ejercicio-01-intro-API's
-    ├ modulo-2-leccion-02-ejercicio-02-API's
-    └ ejercicios-resueltos
+```text
+/ejercicios-resueltos-materiales
+    / modulo-1
+      ├ modulo-1-leccion-01-ejercicio-01-variables
+      ├ modulo-1-leccion-01-ejercicio-02-listas-y-tuplas
+      └ ejercicios-resueltos
+  
+    / modulo-2
+      ├ modulo-2-leccion-01-ejercicio-01-intro-API's
+      ├ modulo-2-leccion-02-ejercicio-02-API's
+      └ ejercicios-resueltos
+      ...
+```
+
+
+```text
+
 
 
     ...
