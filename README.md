@@ -25,11 +25,3 @@ Los ejercicios están colocados por orden con la siguiente nomenclatura:
       └ ejercicios-resueltos
       ...
 ```
-
-
-```text
-
-
-
-    ...
-```
