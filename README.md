@@ -1,2 +1,27 @@
-# da-promo-63-pt-ejercicios-resueltos-materiales
-En este repositorio se subirán las soluciones de los ejercicios que tenemos en el git book
+# Repositorio de ejercicios realizados en clase por las profes de la promoción 63
+
+En este repositorio las profesoras vamos a subir ejemplos y ejercicios realizados en clase para que podáis practicar.
+
+## Cómo trabajar con este repo
+
+- Es muy importante que **antes de nada te clones el repositorio en tu ordenador**, de esta manera siempre tendrás acceso a los ejercicios.
+- En este repo no debes subir ejercicios, utilízalo como fuente de recursos, si quieres trabajar sobre un ejercicio crea una copia para poder modificarla pero no la subas a este repo.
+- **ES MUY IMPORTANTE que hagas `git pull` periódicamente** de este repo para tener actualizado el material, los profes subiremos ejercicios todos los días y de esta manera te asegurarás que estás a la última ;)
+
+## Entendiendo la estructura del repo
+
+```text
+/da-promo-63-ejercicios-en-clase
+  / modulo-1
+    ├ modulo-1-leccion-01-ejercicio-01-variables
+    ├ modulo-1-leccion-01-ejercicio-02-listas-y-tuplas
+    └ ejercicios-resueltos
+
+  / modulo-2
+    ├ modulo-2-leccion-01-ejercicio-01-intro-API's
+    ├ modulo-2-leccion-02-ejercicio-02-API's
+    └ ejercicios-resueltos
+
+
+    ...
+```
